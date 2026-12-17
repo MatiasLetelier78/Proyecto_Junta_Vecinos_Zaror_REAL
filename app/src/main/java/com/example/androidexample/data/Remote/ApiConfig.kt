@@ -8,8 +8,8 @@ package com.example.androidexample.data.Remote
  *   y deja el celular y el PC en la misma red.
  */
 object ApiConfig {
-    // Para Celular Físico y Emulador en la misma red WiFi de tu PC:
-    const val HOST = "192.168.1.126"
+    // Emulador de Android Studio (10.0.2.2 apunta al localhost de la máquina host)
+    const val HOST = "10.0.2.2"
 
     const val RESERVAS_URL = "http://$HOST:8081/"      // reservas-service
     const val FINANZAS_URL = "http://$HOST:8082/"      // finanzas-service
